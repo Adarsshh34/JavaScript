@@ -6,7 +6,7 @@ JWT is a stateless, self-contained token used for authentication and authorizati
 
 Header : {"alg": "HS256","typ": "JWT"}
 Payload : {"sub": "adarsh","role": "ADMIN","iat": 1700000000,"exp": 1700003600 }
-Signature : HMACSHA256( base64(header) + "." + base64(payload) , secret)
+Signature : HMACSHA256( base64(header) + "." + base64(payload) , secret/private key)
 
 Q) Difficulty faced while implementing JWT
 
